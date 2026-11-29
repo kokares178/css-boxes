@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>css box model demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>The CSS Box Model Explained</h1>
+      <hr />
+      <section class="antonomy">
+        <h2>Anatomy of an Element Box</h2>
+        <p>
+          Every element on a page is a rectangular box. This diagram shows its
+          layers.
+        </p>
+      </section>
+
+
+
+      <section class="rectangular-box">
+        <div class="margin">
+          <span class="margin1">margin</span>
+
+          <div class="padding">
+            <span class="padding1">padding</span>
+
+            <div class="content">
+              <span class="content1">content</span>
+              <span class="content2">height:100px </span><br />
+              <span class="content3">width 250</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+      <section>
+        <div class="box-sizing">
+          <h2 class="box-sizing2">
+            Box-sizing: <span class="c1">content-box</span> vs.
+            <span class="c2">border.box</span>
+          </h2>
+
+          <p class="para">
+            Both boxex below are given the exact same style:
+            <span class="para1">width:100%,</span>
+            <span class="para2">padding:20px,</span>
+            <span class="para3">border:5px.</span>
+            and observe how they behave differently inside their parent
+            container.
+          </p>
+        </div>
+
+        <div class="box-content">
+          <div class="box-content1">
+            <span class="p1">box-sizing: content-box (Default)</span><br />
+            <span class="p2"
+              >The width and height apply only to the content area.</span
+            ><br />
+
+            <span class="p3">Total Width:</span>
+            <span class="p4">100% (width) + 40px (padding) + 10px (border). This makes it
+              overflow its parent!</span
+            >
+          </div>
+          <br />
+
+          <div class="Intuitive">
+            <span class="p5">box-sizing: border-box (Intuitive)</span><br />
+            <span class="p6"
+              >The width and height include the content, padding, AND
+              border.</span
+            ><br />
+
+            <span class="p7">Total Width:</span>
+            <span class="p8"
+              >The padding and border are subtracted from the content area, so
+              it fits perfectly.</span
+            >
+          </div>
+        </div>
+
+        <div class="summary">
+          <p>
+            <strong>Key Takeaway:</strong> Using box-sizing: border-box; makes
+            creating layouts much more predictable because the element's final
+            size is the same as the width/height you define.
+          </p>
+        </div>
+        
+
+      </section>
+
+
+    </div>
+  </body>
+</html>
